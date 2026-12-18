@@ -31,8 +31,6 @@ python3 -m http.server
 
 Then visit `http://localhost:8000`.
 
-Note: `index.html` loads jQuery over `http://`, which browsers may block as mixed content on an `https://` page — switching that script URL to `https://` fixes it.
-
 ## Author
 
 Priyansh Liya — [Priyansh-0-1](https://github.com/Priyansh-0-1)
